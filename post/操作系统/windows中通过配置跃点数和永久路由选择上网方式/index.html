@@ -96,8 +96,8 @@
 </span></span><span class=line><span class=cl>  网络地址          网络掩码  网关地址  跃点数
 </span></span><span class=line><span class=cl>          0.0.0.0          0.0.0.0      10.160.83.1      <span class=nv>10</span>
 </span></span><span class=line><span class=cl><span class=o>===========================================================================</span>
-</span></span><span class=line><span class=cl>...</span></span></code></pre></div><p>可以看到手动修改了永久路由的跃点数，但是即使这样，活动路由中接口13的默认路由的跃点数仍然大于接口17。这说明通过命令行修改接口的跃点数效果不是很理想，因此下面可以通过界面来修改跃点数。
-<a data-fancybox=gallery href=windows%e7%95%8c%e9%9d%a2%e4%bf%ae%e6%94%b9%e8%b7%83%e7%82%b9%e6%95%b0.png><img class=mx-auto alt=windows界面修改跃点数 src=windows%e7%95%8c%e9%9d%a2%e4%bf%ae%e6%94%b9%e8%b7%83%e7%82%b9%e6%95%b0.png></a></p><p>上面通过界面修改完跃点数的结果如下:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-sh data-lang=sh><span class=line><span class=cl>&gt; route print -4
+</span></span><span class=line><span class=cl>...</span></span></code></pre></div><p>可以看到手动修改了永久路由的跃点数，但是即使这样，活动路由中接口13的默认路由的跃点数仍然大于接口17。这说明通过命令行修改接口的跃点数效果不是很理想，因此下面可以通过界面来修改跃点数。<a data-fancybox=gallery href=windows%e7%95%8c%e9%9d%a2%e4%bf%ae%e6%94%b9%e8%b7%83%e7%82%b9%e6%95%b0.webp>
+<img class=mx-auto alt=windows界面修改跃点数 src=windows%e7%95%8c%e9%9d%a2%e4%bf%ae%e6%94%b9%e8%b7%83%e7%82%b9%e6%95%b0.webp></a></p><p>上面通过界面修改完跃点数的结果如下:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-sh data-lang=sh><span class=line><span class=cl>&gt; route print -4
 </span></span><span class=line><span class=cl><span class=o>===========================================================================</span>
 </span></span><span class=line><span class=cl>接口列表
 </span></span><span class=line><span class=cl> 13...cc <span class=m>28</span> aa <span class=m>08</span> <span class=m>76</span> c3 ......Realtek PCIe GbE Family Controller
